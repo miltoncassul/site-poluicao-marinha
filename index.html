@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Poluição Marinha e Preservação da Vida Marinha</title>
+  <meta name="description" content="Projeto da Feira de Ciências: Poluição Marinha e Sustentabilidade.">
+  <style>
+:root{
+  --bg:#0b1f2a;
+  --ink:#0a1a23;
+  --sea:#0e3746;
+  --accent:#18a999;
+  --accent-2:#76d8c4;
+  --paper:#ffffff;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,Noto Sans,sans-serif;color:#0b1f2a;background:#f2fbfb}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+header.hero{
+  position:relative;
+  min-height:60vh;
+  display:grid;
+  place-items:center;
+  color:#fff;
+  overflow:hidden;
+  background:linear-gradient(180deg,rgba(0,0,0,.35),rgba(0,0,0,.55)), url('assets/images/img1.jpeg') center/cover no-repeat;
+}
+.hero .wrap{padding:5rem 1rem;max-width:1100px;width:100%}
+.badge{display:inline-block;padding:.3rem .6rem;border:1px solid rgba(255,255,255,.6);border-radius:999px;font-size:.9rem;letter-spacing:.02em;background:rgba(255,255,255,.1)}
+h1{font-size:clamp(1.8rem,4.5vw,3.2rem);margin:.6rem 0 0}
+.sub{opacity:.95;max-width:60ch;line-height:1.5}
+.cta{margin-top:1rem;display:flex;gap:.7rem;flex-wrap:wrap}
+.button{padding:.8rem 1rem;border-radius:12px;border:none;cursor:pointer;font-weight:600}
+.button.primary{background:var(--accent);color:#062d2a}
+.button.ghost{background:transparent;border:2px solid rgba(255,255,255,.75);color:#fff}
+
+main{max-width:1100px;margin:auto;padding:2rem 1rem 4rem}
+section{background:#fff;border-radius:18px;box-shadow:0 10px 25px rgba(3,40,54,.06);padding:1.25rem; margin:1rem 0}
+section h2{margin:.5rem 0 1rem;font-size:clamp(1.3rem,3vw,2rem)}
+.grid{display:grid;gap:1rem}
+@media(min-width:900px){.grid.two{grid-template-columns:1fr 1fr} .grid.three{grid-template-columns:repeat(3,1fr)}}
+.card{background:#f8fffe;border:1px solid #e2f2ef;border-radius:14px;padding:1rem}
+.card h3{margin-top:.3rem}
+ul{padding-left:1.2rem}
+figure{margin:0}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:.75rem}
+.gallery img{width:100%;height:220px;object-fit:cover;border-radius:12px}
+blockquote{
+  border-left:4px solid var(--accent);
+  background:#f5fffc;
+  padding:.8rem 1rem;
+  margin:1rem 0;
+  border-radius:8px;
+}
+footer{padding:2rem 1rem;text-align:center;color:#13424a}
+footer .small{opacity:.8}
+.kpis{display:flex;gap:1rem;flex-wrap:wrap}
+.kpi{flex:1;min-width:180px;background:#0e2f38;color:#dcfff8;border-radius:14px;padding:1rem}
+.kpi .big{font-size:1.8rem;font-weight:800}
+nav.top{
+  position:sticky;top:0;background:#ffffffcc;backdrop-filter:saturate(1.2) blur(10px);
+  z-index:100; border-bottom:1px solid #e7f3f1;
+}
+nav.top .inner{max-width:1100px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:.6rem 1rem}
+nav .links a{margin:0 .5rem;font-weight:600;color:#09373a}
+nav .links a:hover{color:#0e6b63}
+#qr-area{display:flex;align-items:center;gap:.8rem;flex-wrap:wrap}
+#qr-area img{width:110px;height:110px;border-radius:8px;border:1px solid #cdeae5}
+.small-note{font-size:.9rem;opacity:.8}
+</style>
+</head>
+<body>
+  <nav class="top">
+    <div class="inner">
+      <div class="brand"><strong>EcoMar</strong> • Feira de Ciências</div>
+      <div class="links">
+        <a href="#ameacas">Ameaças</a>
+        <a href="#preservacao">Preservação</a>
+        <a href="#importancia">Importância</a>
+        <a href="#acoes">Ações</a>
+        <a href="#galeria">Galeria</a>
+      </div>
+      <div id="qr-area">
+        <span class="small-note">Aponte a câmera para acessar:</span>
+        <img src="qr-code.png" alt="QR code para esta página">
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="wrap">
+      <span class="badge">Sustentabilidade • Vida Marinha</span>
+      <h1>Poluição Marinha e Preservação da Vida Marinha</h1>
+      <p class="sub">A poluição marinha ameaça a biodiversidade e a saúde dos ecossistemas. Este site resume as principais ameaças e o que podemos fazer para proteger nossos oceanos.</p>
+      <div class="cta">
+        <a class="button primary" href="#acoes">Quero agir agora</a>
+        <a class="button ghost" href="#preservacao">Aprender mais</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    
+<section id="ameacas">
+  <h2>Principais Ameaças</h2>
+  <div class="grid two">
+    <div class="card">
+      <h3>Poluição Marinha</h3>
+      <p>Descargas de esgotos, vazamentos de petróleo, descarte de lixo e pesticidas.</p>
+    </div>
+    <div class="card">
+      <h3>Mudanças Climáticas</h3>
+      <p>Acidificação dos oceanos, branqueamento de corais e migração de peixes.</p>
+    </div>
+    <div class="card">
+      <h3>Pesca Excessiva</h3>
+      <p>Captura desenfreada de peixes e outras criaturas marinhas.</p>
+    </div>
+    <div class="card">
+      <h3>Destruição de Habitats</h3>
+      <p>Desenvolvimento costeiro, dragagem e outras atividades humanas.</p>
+    </div>
+    <div class="card">
+      <h3>Espécies Invasoras</h3>
+      <p>Competição com espécies nativas por alimento, espaço e abrigo.</p>
+    </div>
+  </div>
+</section>
+
+<section id="preservacao">
+  <h2>Formas de Preservação</h2>
+  <ul>
+    <li><strong>Áreas Marinhas Protegidas:</strong> preservar a biodiversidade e garantir reprodução e alimentação.</li>
+    <li><strong>Regulamentação da Pesca:</strong> limites de captura e zonas de proteção.</li>
+    <li><strong>Redução da Poluição:</strong> menos plástico, reciclagem e políticas públicas.</li>
+    <li><strong>Conscientização e Educação:</strong> divulgar os impactos das ações humanas.</li>
+    <li><strong>Ecoturismo Sustentável:</strong> turismo responsável que incentiva a conservação.</li>
+  </ul>
+</section>
+
+<section id="importancia">
+  <h2>Importância da Preservação</h2>
+  <blockquote>
+    Os oceanos produzem cerca de <strong>70% do oxigênio</strong> que respiramos e fornecem alimento, renda e proteção costeira.
+  </blockquote>
+  <div class="kpis">
+    <div class="kpi"><div class="big">70%</div>Do oxigênio do planeta</div>
+    <div class="kpi"><div class="big">8M+</div>Toneladas de plástico/ano nos mares</div>
+    <div class="kpi"><div class="big">>3B</div>Pessoas dependem de proteína marinha</div>
+  </div>
+</section>
+
+<section id="acoes">
+  <h2>Ações que Você Pode Tomar</h2>
+  <ul>
+    <li>Reduza o uso de plástico (leve sua garrafa e sacola reutilizável).</li>
+    <li>Apoie organizações e projetos de conservação marinha.</li>
+    <li>Participe de mutirões de limpeza de praias e rios.</li>
+    <li>Informe-se e compartilhe conhecimento sobre preservação da vida marinha.</li>
+  </ul>
+</section>
+
+<section id="galeria">
+  <h2>Imagens &amp; Evidências</h2>
+  <div class="gallery">
+    <figure><img src='assets/images/img1.jpeg' alt='Foto relacionada à poluição marinha'></figure>
+<figure><img src='assets/images/img2.jpeg' alt='Foto relacionada à poluição marinha'></figure>
+<figure><img src='assets/images/img3.jpeg' alt='Foto relacionada à poluição marinha'></figure>
+<figure><img src='assets/images/img4.jpeg' alt='Foto relacionada à poluição marinha'></figure>
+<figure><img src='assets/images/img5.jpeg' alt='Foto relacionada à poluição marinha'></figure>
+  </div>
+</section>
+
+<section id="conclusao">
+  <h2>Conclusão</h2>
+  <p>A preservação da vida marinha é um desafio que exige ação coletiva e individual. Juntos, podemos fazer a diferença e garantir um futuro saudável para os oceanos e para o planeta Terra.</p>
+</section>
+
+  </main>
+
+  <footer>
+    <p>Projeto desenvolvido para a Feira de Ciências – Tema: Poluição Marinha &amp; Sustentabilidade.</p>
+    <p class="small">Créditos das imagens: organização e alunos responsáveis pela coleta e registro.</p>
+  </footer>
+
+  <script>
+  // Scroll suave
+  document.querySelectorAll('a[href^="#"]').forEach(a => a.addEventListener('click', e => {
+      e.preventDefault();
+      document.querySelector(a.getAttribute('href')).scrollIntoView({behavior:'smooth'});
+  }));
+  </script>
+</body>
+</html>
